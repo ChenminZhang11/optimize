@@ -1,0 +1,26 @@
+# MATLAB
+*.asv
+*.mat
+*.fig
+*.p
+*.mexa64
+*.mexw64
+*.mexw32
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Output files
+*.png
+*.jpg
